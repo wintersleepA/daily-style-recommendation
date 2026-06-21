@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Orbitron:wght@400;600;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-800 bg-slate-50 transition-colors duration-500;
+  }
+}
+
+/* Theme variables and classes */
+.theme-princess {
+  --color-primary: 219, 39, 119; /* db2777 */
+  --color-border: 249, 168, 212; /* f9a8d4 */
+  --font-display: 'Playfair Display', serif;
+  background-color: #FFF5F7;
+  color: #4A2C2A;
+}
+
+.theme-space {
+  --color-primary: 139, 92, 246; /* violet-500 */
+  --color-border: 167, 139, 250; /* a78bfa */
+  --font-display: 'Orbitron', sans-serif;
+  background-color: #0c0a0f;
+  color: #f3f4f6;
+}
+
+/* Custom Bento Box Classes */
+.bento-card {
+  @apply rounded-3xl p-5 border-2 transition-all duration-300;
+}
+
+.theme-princess .bento-card {
+  background-color: #ffffff;
+  border-color: #F9A8D4;
+  color: #4A2C2A;
+  box-shadow: 4px 4px 0px #F9A8D4;
+}
+
+.theme-space .bento-card {
+  background-color: #15121e;
+  border-color: rgba(139, 92, 246, 0.3);
+  color: #f3f4f6;
+  box-shadow: 4px 4px 0px rgba(139, 92, 246, 0.25);
+}
+
+/* Featured Bento Box */
+.bento-card-featured {
+  @apply rounded-[2.5rem] p-6 border-2 transition-all duration-300;
+}
+
+.theme-princess .bento-card-featured {
+  background-color: #ffffff;
+  border-color: #F9A8D4;
+  color: #4A2C2A;
+  box-shadow: 6px 6px 0px #F9A8D4;
+}
+
+.theme-space .bento-card-featured {
+  background-color: #15121e;
+  border-color: rgba(139, 92, 246, 0.4);
+  color: #f3f4f6;
+  box-shadow: 6px 6px 0px rgba(139, 92, 246, 0.35);
+}
+
+/* Custom glow effects for cosmic space */
+.glow-purple {
+  box-shadow: 0 0 15px rgba(167, 139, 250, 0.4);
+}
+
+.glow-pink {
+  box-shadow: 0 0 15px rgba(251, 113, 133, 0.4);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 4px;
+}
+.theme-space ::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.4);
+}
+
+/* Animations helper */
+@keyframes sparkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.animate-sparkle {
+  animation: sparkle 2s infinite ease-in-out;
+}
+

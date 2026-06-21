@@ -1,0 +1,46 @@
+/* style.css */
+/* Custom theme tweaks */
+/* Ensure body takes full height and applies theme background */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Theme classes applied to the root element */
+.theme-female {
+  background-color: #ffebf0; /* soft pink */
+}
+.theme-male {
+  background-color: #f0e6ff; /* light purple */
+}
+
+/* Emoji styling */
+.emoji {
+  font-size: 1.5rem;
+  margin-right: 0.25rem;
+}
+
+/* Container for outfit items */
+.outfit-card {
+  @apply bg-white rounded-lg shadow-md p-4 m-2 flex flex-col items-center text-center;
+}
+.outfit-card img {
+  @apply w-32 h-32 object-cover rounded-md mb-2;
+}
+
+/* Save button styling */
+.save-btn {
+  @apply mt-2 px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 transition-colors;
+}
+
+/* Closet grid */
+.closet-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4;
+}
+
+/* Calendar events list */
+.event-item {
+  @apply p-2 border-b border-gray-200;
+}
